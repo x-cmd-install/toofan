@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 1376598,
       "digest": "sha256:69b8fa77afe265451c8a94002f4e4147d1eb68a3adbda4925a8075d90ba1fa03",
-      "download_count": 109,
+      "download_count": 136,
       "created_at": "2026-11-26T12:01:04Z",
       "updated_at": "2026-11-26T12:01:04Z",
       "browser_download_url": "https://github.com/vyrx-dev/toofan/releases/download/v2.4.3/toofan_2.4.3_linux_amd64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 1277803,
       "digest": "sha256:3708c599dd25931ace04a2c002daa510923cdac5d009c873b6cd6d71a0edd532",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-26T12:01:03Z",
       "updated_at": "2026-11-26T12:01:03Z",
       "browser_download_url": "https://github.com/vyrx-dev/toofan/releases/download/v2.4.3/toofan_2.4.3_linux_arm64.tar.gz"
