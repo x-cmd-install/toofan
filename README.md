@@ -32,7 +32,7 @@ Total: **3,417** lines of code across **57** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.4.3` (2026-11-26)
-- **Last commit**: 2026-11-26
+- **Last commit**: 2026-12-01
 - **Assets in release**: 7
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **3,417** lines of code across **57** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 16 · **Merged PRs**: 26 · **Open PRs**: 2 · **Closed issues**: 30 · **Open issues**: 0 · **Commits**: 93
+- **Releases**: 16 · **Merged PRs**: 26 · **Open PRs**: 2 · **Closed issues**: 30 · **Open issues**: 0 · **Commits**: 94
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 0 | 2 | 0 | 0 | 1 |
-| last60d | 2026-10-01 | 1 | 0 | 2 | 0 | 0 | 2 |
-| 90d | 2026-09-01 | 1 | 0 | 2 | 0 | 0 | 2 |
-| last180d | 2026-06-03 | 6 | 2 | 2 | 5 | 0 | 9 |
-| 360d | 2025-12-05 | 16 | 26 | 2 | 30 | 0 | 78 |
-| last720d | 2024-12-10 | 16 | 26 | 2 | 30 | 0 | 93 |
+| 30d | 2026-11-01 | 1 | 0 | 2 | 0 | 0 | 2 |
+| last60d | 2026-10-02 | 1 | 0 | 2 | 0 | 0 | 3 |
+| 90d | 2026-09-02 | 1 | 0 | 2 | 0 | 0 | 3 |
+| last180d | 2026-06-04 | 6 | 2 | 2 | 2 | 0 | 10 |
+| 360d | 2025-12-06 | 16 | 26 | 2 | 30 | 0 | 79 |
+| last720d | 2024-12-11 | 16 | 26 | 2 | 30 | 0 | 94 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for toofan lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:19:08Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:04:20Z._
