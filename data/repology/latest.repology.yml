@@ -2,12 +2,23 @@
   srcname: toofan-bin
   binname: toofan-bin
   visiblename: toofan-bin
-  version: 2.4.2
-  origversion: 2.4.2-1
+  version: 2.4.3
+  origversion: 2.4.3-1
   status: newest
   summary: A minimal, lightning-fast typing test for your terminal
   maintainers:
     - vyrx@aur
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: toofan
+  visiblename: toofan
+  version: 2.4.2
+  origversion: null
+  status: outdated
+  summary: A minimal, lightning-fast typing TUI for your terminal
+  maintainers:
+    - gwg313@pm.me
   licenses:
     - MIT
 - repo: nix_unstable
@@ -15,9 +26,22 @@
   visiblename: toofan
   version: 2.4.2
   origversion: null
-  status: newest
+  status: outdated
   summary: A minimal, lightning-fast typing TUI for your terminal
   maintainers:
     - gwg313@pm.me
+  licenses:
+    - MIT
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: toofan
+  binname: toofan
+  visiblename: toofan
+  version: 2.3.0
+  origversion: 2.3.0_1
+  status: outdated
+  summary: Minimal, lightning-fast typing TUI for your terminal
+  maintainers:
+    - bachiralfa@gmail.com
   licenses:
     - MIT
