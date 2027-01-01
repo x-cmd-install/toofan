@@ -14,7 +14,7 @@ x install toofan
 
 ## Code insight
 
-Total: **4,537** lines of code across **62** files in the top 5 languages.
+Total: **4,598** lines of code across **62** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -32,27 +32,27 @@ Total: **4,537** lines of code across **62** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.5.1` (2026-12-10)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-31
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 368 · **Forks**: 31 · **Open issues**: 30 · **Contributors**: 12
+- **Stars**: 369 · **Forks**: 31 · **Open issues**: 30 · **Contributors**: 13
 
 ## Totals (cumulative)
 
-- **Releases**: 18 · **Merged PRs**: 28 · **Open PRs**: 1 · **Closed issues**: 30 · **Open issues**: 0 · **Commits**: 100
+- **Releases**: 18 · **Merged PRs**: 29 · **Open PRs**: 0 · **Closed issues**: 30 · **Open issues**: 0 · **Commits**: 104
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 2 | 1 | 1 | 0 | 0 | 3 |
-| last60d | 2026-11-01 | 3 | 2 | 1 | 0 | 0 | 6 |
-| 90d | 2026-10-02 | 3 | 2 | 1 | 0 | 0 | 7 |
-| last180d | 2026-07-04 | 7 | 3 | 1 | 1 | 0 | 13 |
-| 360d | 2026-01-05 | 18 | 28 | 1 | 30 | 0 | 83 |
-| last720d | 2025-01-10 | 18 | 28 | 1 | 30 | 0 | 100 |
+| 30d | 2026-12-02 | 2 | 2 | 0 | 0 | 0 | 6 |
+| last60d | 2026-11-02 | 3 | 3 | 0 | 0 | 0 | 9 |
+| 90d | 2026-10-03 | 3 | 3 | 0 | 0 | 0 | 10 |
+| last180d | 2026-07-05 | 7 | 4 | 0 | 1 | 0 | 16 |
+| 360d | 2026-01-06 | 18 | 29 | 0 | 30 | 0 | 86 |
+| last720d | 2025-01-11 | 18 | 29 | 0 | 30 | 0 | 104 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for toofan lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:45:36Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T08:04:01Z._
