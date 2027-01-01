@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 594,
       "digest": "sha256:f20cd7f18ee1f12d403577b0ee0868dda786f3bc90ffe51a50468ef9f1775969",
-      "download_count": 65,
+      "download_count": 67,
       "created_at": "2026-12-10T15:50:39Z",
       "updated_at": "2026-12-10T15:50:40Z",
       "browser_download_url": "https://github.com/vyrx-dev/toofan/releases/download/v2.5.1/toofan_2.5.1_checksums.txt"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 1343419,
       "digest": "sha256:93ba7b9bfdf016d9055afed8d44736ba7fa6571137a9d72e545e79c793e66f59",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-10T15:50:39Z",
       "updated_at": "2026-12-10T15:50:40Z",
       "browser_download_url": "https://github.com/vyrx-dev/toofan/releases/download/v2.5.1/toofan_2.5.1_darwin_arm64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 1392205,
       "digest": "sha256:2684c8c840978967e0be13ce0e50fc8892ec1a716b80281d363721396d7ce978",
-      "download_count": 298,
+      "download_count": 304,
       "created_at": "2026-12-10T15:50:37Z",
       "updated_at": "2026-12-10T15:50:38Z",
       "browser_download_url": "https://github.com/vyrx-dev/toofan/releases/download/v2.5.1/toofan_2.5.1_linux_amd64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 1506633,
       "digest": "sha256:f53aa791f29dd261620012ae541ca1c650bb61d5b767c161a2f327bf73516b92",
-      "download_count": 4,
+      "download_count": 7,
       "created_at": "2026-12-10T15:50:37Z",
       "updated_at": "2026-12-10T15:50:38Z",
       "browser_download_url": "https://github.com/vyrx-dev/toofan/releases/download/v2.5.1/toofan_2.5.1_windows_amd64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 1380106,
       "digest": "sha256:0ff3f8953ab00b5447dd463398b8c047634ce54325f489d3cad5e413c4887f0d",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-10T15:50:37Z",
       "updated_at": "2026-12-10T15:50:38Z",
       "browser_download_url": "https://github.com/vyrx-dev/toofan/releases/download/v2.5.1/toofan_2.5.1_windows_arm64.tar.gz"
